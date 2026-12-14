@@ -18,7 +18,7 @@
     ]
   },
   "svm_char": {
-    "clf__C": 10.0,
+    "clf__C": 1.0,
     "tfidf__ngram_range": [
       3,
       5
@@ -32,7 +32,7 @@
     ]
   },
   "svm_combined": {
-    "clf__C": 10.0,
+    "clf__C": 1.0,
     "features__ngram_range": [
       3,
       5
